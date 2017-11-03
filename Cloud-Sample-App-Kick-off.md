@@ -1,4 +1,4 @@
-****Welcome to Cloud Sample App projects! ****
+**Welcome to Cloud Sample App projects!**
 
 This project is designed to help us get familiar with the development workflow for an App in Cloud, and know more about of the use case of a could app developer. 
 
@@ -8,6 +8,7 @@ We plan to create an App and use Github as repository, wercker as build, test, d
 Here is the meeting minutes for kick off meeting held on Oct 31th:
 
 **Attendees**
+
 Weifeng, HuaZhong, Iris, Ally, May, Emily, Ruby
 
 **Agenda**
@@ -28,6 +29,7 @@ Weifeng, HuaZhong, Iris, Ally, May, Emily, Ruby
    * Ally, May, Emily, Hui, Ruby: Go through wercker quick start tutorials with go (http://devcenter.wercker.com/docs/quickstarts/building/golang)
 
 **The agenda for next meeting**
-    * Review Huazhong's requirement
-    * on design part
-    * Q&A on sample runs
+
+   * Review Huazhong's requirement
+   * on design part
+   * Q&A on sample runs
