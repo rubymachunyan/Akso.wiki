@@ -1,0 +1,16 @@
+# Go project integrate with Wercker
+http://devcenter.wercker.com/docs/quickstarts/building/golang
+
+# Go
+## Recommendation on Go learning Vedio
+ * http://techbus.safaribooksonline.com/9781786460103 (in English)
+ * http://www.imooc.com/learn/345?mc_marking=897df86a0080aa93abc958e588b5f544&mc_channel=syb22 (in Chinese)
+ 
+## Recommendation on Go IDE
+ * Visual Studio Code + Go: https://marketplace.visualstudio.com/items?itemName=lukehoban.Go
+ * eclipes + go plugin
+ * Jetbrains golang: https://www.jetbrains.com/go/
+ * Sublime Text: https://www.sublimetext.com/
+ * idea+go plugin: http://blog.csdn.net/qinxiandiqi/article/details/50319953
+ 
+ 
