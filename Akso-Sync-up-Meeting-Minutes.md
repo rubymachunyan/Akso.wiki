@@ -1,7 +1,33 @@
+# Nov 17th, 2017
 
+**Attendees**
+
+Weifeng, HuaZhong, Iris, Ally, May, Jessica, Xue, Ruby
+
+**Agenda**
+
+ * Review and discuss on the design doc given by Ally
+     * Suggest to add another 2 tables: tag and material type.
+     * Suggest to add required or optional to each variable used in rest method
+     * Suggest to mark the key in the db table
+     * Discussed on every input of the rest method and give some comments
+ * Review and discuss the UI sent by Ruby
+     * For now, allow user to input 2 kinds of material by using selection list.
+     * Consider the look of mobile device, list one table for one material.
+     * Add delete button in query results page.
+
+**Action Items**
+   * All: continue to learn on go program.
+   * Ally, Ruby: update the design of API and UI.
+   * Xue: Help to create a rest implementation framework and give few samples according to Ally's updated design doc. (This was assigned after the meeting)
+
+**The agenda for next meeting**
+   * Sync up on the assignment status
+   * Review Xue's framework.
+   * Make the assignment for implementation of each class.
+    
 
 # Nov 8th, 2017
-Here is the meeting minutes for kick off meeting held on Oct 31th:
 
 **Attendees**
 
