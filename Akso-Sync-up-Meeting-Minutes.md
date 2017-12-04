@@ -1,3 +1,25 @@
+# Dec 4th, 2017
+
+**Attendees**
+
+Weifeng, HuaZhong, Iris, Ally, May, Jessica, Xue, Ruby, Hui, Emily
+
+**Agenda**
+
+ * Review rest implementation framework
+ * Review and assign tasks
+
+**Action Items**
+   * Huazhong, Xue   : UI implement
+   * Ally,     Hui   : Go DB API
+   * Iris,     May   : Docker pack/push scripts
+   * Weifeng,Jessica : My SQL deploy on k8s
+   * Emily           : My SQL sql scripts
+
+**The agenda for next meeting**
+   * Sync up on the assignment status
+
+
 # Nov 17th, 2017
 
 **Attendees**
