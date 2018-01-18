@@ -9,6 +9,10 @@ http://devcenter.wercker.com/docs/quickstarts/building/golang
  * http://blog.csdn.net/wangshubo1989/article/details/71128972 (in Chinese)
 ## Build Web Application with Golang
  * https://github.com/astaxie/build-web-application-with-golang/blob/master/zh/preface.md
+## Static Analysis Tool
+ * go vet - Examines Go source code and reports suspicious (https://golang.org/cmd/vet/).
+ * golint - Prints out coding style mistakes in Go source code. (https://github.com/golang/lint)
+ * safesql - Static analysis tool for Golang that protects against SQL injections (https://github.com/stripe/safesql).
  
 ## Recommendation on Go IDE
  * Visual Studio Code + Go: https://marketplace.visualstudio.com/items?itemName=lukehoban.Go
